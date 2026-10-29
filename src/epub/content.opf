@@ -70,13 +70,17 @@
 		<meta property="role" refines="#author" scheme="marc:relators">ill</meta>
 		<dc:contributor id="artist">Claude Monet</dc:contributor>
 		<meta property="file-as" refines="#artist">Monet, Claude</meta>
-		<meta property="schema:alternateName" refines="#author">Oscar-Claude Monet</meta>
+		<meta property="schema:alternateName" refines="#artist">Oscar-Claude Monet</meta>
 		<link href="https://en.wikipedia.org/wiki/Claude_Monet" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79055527.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">Brian Raiter</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Raiter, Brian</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
+		<dc:contributor id="producer-1">David Reimer</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Reimer, David</meta>
+		<link href="https://github.com/dajare" refines="#producer-1" rel="schema:url"/>
+		<link href="https://id.loc.gov/authorities/names/n92075987.html" refines="#producer-1" rel="schema:sameAs"/>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
@@ -85,10 +89,6 @@
 		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">wat</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">wat</meta>
-		<dc:contributor id="producer-1">David Reimer</dc:contributor>
-		<meta property="file-as" refines="#producer-1">Reimer, David</meta>
-		<link href="https://github.com/dajare" refines="#producer-1" rel="schema:url"/>
-		<link href="https://id.loc.gov/authorities/names/n92075987.html" refines="#producer-1" rel="schema:sameAs"/>
 		<dc:contributor id="producer-2">Alex Cabal</dc:contributor>
 		<meta property="file-as" refines="#producer-2">Cabal, Alex</meta>
 		<link href="https://alexcabal.com/" refines="#producer-2" rel="schema:url"/>
